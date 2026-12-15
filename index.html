@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <div class="glow glow-a" aria-hidden="true"></div>
@@ -153,11 +153,34 @@ class <b>Developer</b>
 <p class="label reveal">06 / Contact</p>
 <h2 class="reveal">Let's build something <span>useful.</span></h2>
 <p class="reveal delay-1">Have an opportunity or a project in mind? Let's connect.</p>
-<a class="btn reveal delay-2" href="mailto:chandankumaryadav.dev@gmail.com">Get in touch ↗</a>
+<button class="btn reveal delay-2" type="button" data-open-enquiry>Send an enquiry ↗</button>
 <p class="reveal delay-2"><a href="https://github.com/ychandan93" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://www.linkedin.com/in/chandankumar-yadav-2b5b9a240/" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
 </section>
 </main>
 <footer class="wrap">© 2026 Chandankumar S. Yadav · <a href="#home">Back to top ↑</a></footer>
+<div class="enquiry" id="enquiry" hidden>
+<div class="enquiry-panel" role="dialog" aria-modal="true" aria-labelledby="enquiry-title">
+<button class="enquiry-close" type="button" data-close-enquiry aria-label="Close enquiry form">×</button>
+<p class="label">Direct enquiry</p>
+<h2 id="enquiry-title">Let's make something <span>happen.</span></h2>
+<p class="enquiry-lead">Tell me about the role, product or technical requirement. I read each enquiry myself.</p>
+<form id="enquiry-form" novalidate>
+<input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="fields">
+<label>Full name *<input name="name" type="text" required maxlength="80" placeholder="Your full name"></label>
+<label>Company name<input name="company" type="text" maxlength="80" placeholder="Company / organisation"></label>
+<label>Email address *<input name="email" type="email" required maxlength="120" placeholder="you@company.com"></label>
+<label>Phone number<span class="phone"><select name="code" aria-label="Country code"><option value="+91">IN +91</option><option value="+1">US +1</option><option value="+44">UK +44</option><option value="+971">AE +971</option><option value="+65">SG +65</option><option value="+61">AU +61</option></select><input name="phone" type="tel" inputmode="numeric" maxlength="15" placeholder="98765 43210"></span></label>
+<label class="full">Subject *<input name="subject" type="text" required maxlength="140" placeholder="Job opportunity / Project enquiry / Technical collaboration"></label>
+<label class="full">Message *<textarea name="message" required maxlength="2000" rows="4" placeholder="Tell me about the role, project, team and next steps."></textarea></label>
+<label class="full">Role description / project brief<input name="attachment" type="file" accept=".pdf,.doc,.docx,.txt,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document,text/plain"><small>PDF, DOC, DOCX or TXT · maximum 4 MB · optional</small></label>
+</div>
+<label class="check"><input name="confirm" type="checkbox" required><span>I confirm these details are genuine and agree that they may be used to reply to this enquiry.</span></label>
+<p class="form-status" id="form-status" role="status"></p>
+<button class="btn send" type="submit">Send enquiry ↗</button>
+</form>
+</div>
+</div>
 <script src="script.js"></script>
 </body>
 </html>
