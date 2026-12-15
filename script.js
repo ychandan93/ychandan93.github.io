@@ -1,0 +1,1 @@
+const menu=document.getElementById('menu');const links=document.getElementById('links');menu.addEventListener('click',()=>{links.classList.toggle('open');menu.setAttribute('aria-expanded',links.classList.contains('open'))});links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
