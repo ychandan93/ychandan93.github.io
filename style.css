@@ -141,14 +141,14 @@ h3{margin:8px 0;font-size:20px;font-family:var(--display)}
 .collab-head p{margin:0}
 .team{
   display:grid;
-  grid-template-columns:1fr 92px 1fr;
+  grid-template-columns:minmax(0,1fr) 72px minmax(0,1fr) 72px minmax(0,1fr);
   margin-top:28px;
   border:1px solid var(--line);
   border-radius:16px;
   overflow:hidden;
   background:#101612;
 }
-.person{border:0;border-radius:0;padding:32px;min-width:0}
+.person{border:0;border-radius:0;padding:26px 22px;min-width:0}
 .avatar{
   display:grid;place-items:center;
   width:62px;height:62px;margin:18px 0 12px;
@@ -157,6 +157,7 @@ h3{margin:8px 0;font-size:20px;font-family:var(--display)}
   background:linear-gradient(145deg,#243028,#121815);
   font-family:var(--display);font-weight:700;letter-spacing:-.04em;
 }
+.avatar.ui{border-color:rgba(122,162,255,.5)}
 .avatar.qa{border-color:rgba(241,138,175,.45)}
 .role{font:12px var(--mono)!important;color:#c5d0c4!important}
 .bridge{
@@ -185,6 +186,10 @@ footer{border-top:1px solid var(--line);padding:24px 0 32px;color:var(--muted);f
 @keyframes pulse{70%,100%{box-shadow:0 0 0 10px rgba(198,243,106,0)}}
 @keyframes sheen{0%{background-position:0 0}100%{background-position:180% 0}}
 @keyframes drift{0%,100%{transform:translateY(0)}50%{transform:translateY(24px)}}
+@media(max-width:1100px){
+  .team{grid-template-columns:1fr}
+  .bridge{flex-direction:row;min-height:72px;border-inline:0;border-block:1px solid var(--line)}
+}
 @media(max-width:860px){
   #menu{display:block}
   #links{
